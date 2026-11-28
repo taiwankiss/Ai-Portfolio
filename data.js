@@ -151,7 +151,7 @@ window.PROJECTS = [
     stats: [['732', '筆訂單'], ['895', '個品項'], ['428,904', 'NT$ 總消費']],
     work: [5, 3], ver: ['3', '個提案'],
     // version screenshots, oldest first: the BEFORE / AFTER chapter steps through them
-    vers: [['shopping-v1', '提案一'], ['shopping-v2', '提案二'], ['shopping-v3', '石膏材質'], ['shopping-1', '上線']],
+    vers: [['shopping-v1', '提案一'], ['shopping-v2', '提案二'], ['shopping-v3', '石膏材質'], ['shopping-v4', '上線'], ['shopping-1', '改版']],
     // REFLECTION chapter: strategic take-aways — decisions and trade-offs I learned, and where it should go next (drafts: edit freely)
     learn: ['先有乾淨的資料，才有好故事。九年半的訂單要先整理分類，視覺才有東西可說。', '用一個具體的物件（購物車）承載抽象的數字，讓人願意往下看。形式要服務敘事，不是炫技。', '同時做三個提案再選，比一開始就定案更快找到對的方向。'],
     better: ['做成可以套用別人資料的範本，這份報告才有機會變成可重複的產品。', '消費資料很私人，公開之前要先決定哪些該遮、哪些能留。'],
