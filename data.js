@@ -209,7 +209,7 @@ window.PROJECTS = [
     key: 'shopping',
     title: 'Shopping Insight',
     tag: 'Data',
-    sub: 'Nine years of Taobao orders',
+    sub: 'Nine years of online shopping',
     year: '2026',
     color: '#4f7cff',
     color2: '#edeae4',
