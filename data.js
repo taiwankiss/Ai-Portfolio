@@ -191,7 +191,7 @@ window.PROJECTS = [
       ['練跑卡片每張都一樣', '大小看距離、顏色看配速，跑步機改畫成一圈 1 km 的跑道'],
       ['卡片一開始就跑完動畫，滑到時已經停了', '滑到才跳出，路線和數字同時開始跑'],
     ],
-    stats: [['11', '場賽事'], ['133', '次練跑'], ['1,126', 'km 練跑里程']],
+    stats: [['11', '場賽事'], ['134', '次練跑'], ['1,132', 'km 練跑里程']],
     work: [1, 1], ver: ['2', '個版本'],
     // version screenshots, oldest first: the BEFORE / AFTER chapter steps through them
     vers: [['running-v1', '舊版'], ['running-1', '改版']],
