@@ -220,16 +220,16 @@ window.PROJECTS = [
     stats: [['732', '筆訂單'], ['895', '個品項'], ['428,904', 'NT$ 總消費']],
     work: [5, 3], ver: ['3', '個提案'],
     // version screenshots, oldest first: the BEFORE / AFTER chapter steps through them
-    vers: [['shopping-v1', '提案一'], ['shopping-v2', '提案二'], ['shopping-v3', '石膏材質'], ['shopping-v4', '上線'], ['shopping-v5', '3D 改版'], ['shopping-1', '大字簡報']],
+    vers: [['shopping2-v1', '提案一'], ['shopping2-v2', '提案二'], ['shopping2-v3', '石膏材質'], ['shopping2-v4', '上線'], ['shopping2-v5', '3D 改版'], ['shopping2-1', '大字簡報']],
     // REFLECTION chapter: strategic take-aways — decisions and trade-offs I learned, and where it should go next (drafts: edit freely)
     learn: ['先有乾淨的資料，才有好故事。九年半的訂單要先整理分類，視覺才有東西可說。', '先做了華麗的 3D 購物車，最後改用大字和數字。讓人記得住的是內容，不是特效。', '同時做三個提案再選，比一開始就定案更快找到對的方向。'],
     better: ['做成可以套用別人資料的範本，這份報告才有機會變成可重複的產品。', '消費資料很私人，公開之前要先決定哪些該遮、哪些能留。'],
     tools: ['Claude', 'Blender', 'Google Sheets'],
     link: 'https://weilee01.com/shopping/',
-    shots: ['shopping-1', 'shopping-2', 'shopping-3', 'shopping-4', 'shopping-5'],
-    mobile: 'shopping-m',
-    mshots: ['shopping-m', 'shopping-m2', 'shopping-m3'],
-    video: 'shopping',
+    shots: ['shopping2-1', 'shopping2-2', 'shopping2-3', 'shopping2-4', 'shopping2-5'],
+    mobile: 'shopping2-m',
+    mshots: ['shopping2-m', 'shopping2-m2', 'shopping2-m3'],
+    video: 'shopping2',
   },
   {
     key: 'home',
