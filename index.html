@@ -401,7 +401,7 @@ function ambient(key) {
 /* pixel sprites: drawn from character maps, so no image files and no Aseprite needed */
 // K / D / T are the sprites' darks (outline, penguin body, hood, boots): kept mid-tone so they never sink into the near-black pages
 const PX = { K: '#66769c', O: '#ff8a3d', W: '#f2efe8', C: 'c' /* project colour */, E: '#1a1a1a', Y: '#ffd23f', R: '#e8453c', G: '#5fd38d', B: '#4f7cff', N: '#8b5a2b', S: '#b8bec6', P: '#ff9bb3', D: '#2f9150', L: '#3fa34d', F: '#f2c79a', T: '#a8743c' };
-// each project's item, 12 x 12: penguin, heart, note, peak with flag, cart, house, dumbbell, pencil
+// each project's item, 12 x 12: penguin, heart, note, peak with flag, running shoe, cart, house, dumbbell, pencil
 const ITEM = {
   zoo: `....KKKK....
 ...KKKKKK...
@@ -463,6 +463,18 @@ RRRRRRRRRRR.
 .KGGGGGGGK..
 KGGGGGGGGGK.
 KKKKKKKKKKK.`,
+  running: `............
+............
+.KRRK.......
+.KRRRK..KK..
+.KRRRRKKRRK.
+.KRRWRRWRRK.
+.KRRRWRRWRRK
+.KRRRRRRRRRK
+.KWWWWWWWWWK
+.KOOWOOWOOWK
+..KKKKKKKKK.
+............`,
   shopping: `KK..........
 .KK.........
 ..KBBBBBBBB.
@@ -555,6 +567,14 @@ YPRBRYPB`,
 LLLLLLLL
 ...TT...
 ...TT...`,
+  running: `.BB..BB.
+.BB..BB.
+..BBBB..
+...RR...
+..YYYY..
+.YYWWYY.
+.YYWWYY.
+..YYYY..`,
   shopping: `..YYYY..
 .YYYYYY.
 YYYKKYYY
